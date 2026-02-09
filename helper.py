@@ -6,7 +6,7 @@ from gtts import gTTS
 
 def call_backend(query: str):
     res = requests.post(
-        "http://localhost:8000/query",
+        os.getenv("BACKEND_URL"),
         json={"query": query},
         timeout=60
     )
