@@ -3,6 +3,9 @@ import speech_recognition as sr
 import tempfile
 import os
 from gtts import gTTS
+from dotenv import load_dotenv
+
+load_dotenv()
 
 def call_backend(query: str):
     res = requests.post(

@@ -3,3 +3,4 @@ datetime
 gTTS
 pydub
 SpeechRecognition
+python-dotenv
